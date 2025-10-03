@@ -1,0 +1,16 @@
+.most-popular-main {
+    background-color: var(--color-darkest);
+    border-radius: var(--border-radius-primary);
+    padding: var(--padding-primary);
+    margin-top: var(--margin-primary);
+}
+
+/* .most-popular-header h4{
+    font-size: 34px;
+} */
+
+.most-popular-items {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}

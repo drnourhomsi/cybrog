@@ -1,0 +1,18 @@
+.most-popular-item {
+    flex: 1 0 calc(25% - var(--padding-primary));
+}
+
+.most-popular-item-image {
+    border-radius: calc(var(--border-radius-primary) / 4);
+    margin-bottom: calc(var(--margin-primary) / 2);
+    width: 100%;
+}
+
+.most-popular-item-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.most-popular-item-title {
+    font-size: 14px;
+}
